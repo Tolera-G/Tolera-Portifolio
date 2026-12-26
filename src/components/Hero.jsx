@@ -1,3 +1,4 @@
+import heroPhoto from '../assets/images/tolera-hero.jpg'
 function Hero() {
   return (
     <section className="hero" aria-labelledby="hero-title">
@@ -6,6 +7,7 @@ function Hero() {
         <p>I like turning problems I see around me into practical tools.</p>
         <a className="button" href="#projects">See my projects</a>
       </div>
+      <img className="hero-photo" src={heroPhoto} alt="Portrait of Tolera Girma" width="280" height="280" />
     </section>
   )
 }
