@@ -1,8 +1,12 @@
+import Footer from './components/Footer'
 function App() {
   return (
-    <main>
-      <h1>Tolera Girma</h1>
-    </main>
+        <>
+      <main id="top">
+        <h1>Tolera Girma</h1>
+      </main>
+      <Footer />
+    </>
   )
 }
 
