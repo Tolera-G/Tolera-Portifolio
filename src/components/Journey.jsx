@@ -1,3 +1,4 @@
+import { skills } from '../data/skills'
 function Journey() {
   return (
     <section id="journey" aria-labelledby="journey-title">
@@ -16,6 +17,15 @@ function Journey() {
           <p>I’m building this site step by step to learn the whole process, from design to deployment.</p>
         </li>
       </ol>
+      <h3 className="subhead">What I know today</h3>
+<ul className="skill-list">
+  {skills.map((skill) => (
+    <li key={skill.name}>
+      <strong>{skill.name}</strong>
+      <span>{skill.detail}</span>
+    </li>
+  ))}
+</ul>
       <h3 className="subhead">What I’m learning next</h3>
 <ul className="tags" aria-label="Skills I am learning">
   <li>React</li>
