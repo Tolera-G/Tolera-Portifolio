@@ -16,6 +16,12 @@ function Journey() {
           <p>I’m building this site step by step to learn the whole process, from design to deployment.</p>
         </li>
       </ol>
+      <h3 className="subhead">What I’m learning next</h3>
+<ul className="tags" aria-label="Skills I am learning">
+  <li>React</li>
+  <li>Backend development</li>
+  <li>Databases</li>
+</ul>
     </section>
   )
 }
