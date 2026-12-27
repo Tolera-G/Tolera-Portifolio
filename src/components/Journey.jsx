@@ -1,0 +1,23 @@
+function Journey() {
+  return (
+    <section id="journey" aria-labelledby="journey-title">
+      <h2 id="journey-title">My Journey</h2>
+      <ol className="timeline">
+        <li>
+          <h3>Jimma Institute of Technology</h3>
+          <p>I’m in my third year of software engineering, building skills that last instead of chasing trends.</p>
+        </li>
+        <li>
+          <h3>ClearCampus</h3>
+          <p>With my team, I developed a concept for a digital clearance system for Jimma University, and a student survey to test the problem. It is at the concept stage.</p>
+        </li>
+        <li>
+          <h3>This portfolio</h3>
+          <p>I’m building this site step by step to learn the whole process, from design to deployment.</p>
+        </li>
+      </ol>
+    </section>
+  )
+}
+
+export default Journey
