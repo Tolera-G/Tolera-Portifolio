@@ -644,3 +644,12 @@ main > section {
     border-color: var(--forest);
   }
 }
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+main section {
+  scroll-margin-top: 80px;
+}
