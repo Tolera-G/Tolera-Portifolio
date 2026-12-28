@@ -19,7 +19,7 @@ function Header() {
   onClick={() => setIsOpen(!isOpen)}
 >
       </button>
-      <nav id="main-nav" aria-label="Main">
+     <nav id="main-nav" aria-label="Main" className={isOpen ? 'open' : ''}></nav> <nav id="main-nav" aria-label="Main">
         <ul>
           <li><a href="#about">About</a></li>
           <li><a href="#journey">My Journey</a></li>
