@@ -1,8 +1,22 @@
 import { useState } from 'react'
 import photo from '../assets/images/tolera-small.jpg'
-
+import { useState, useEffect } from 'react'
 function Header() {
   const [isOpen, setIsOpen] = useState(false)
+  useEffect(() => {
+  const close = () => setIsOpen(false)
+  const handleKey = (event) => {
+    if (event.key === 'Escape') close()
+  }
+
+  document.addEventListener('keydown', handleKey)
+  window.addEventListener('scroll', close, { passive: true })
+
+  return () => {
+    document.removeEventListener('keydown', handleKey)
+    window.removeEventListener('scroll', close)
+  }
+}, [])
 
   return (
     <header className="site-header">
