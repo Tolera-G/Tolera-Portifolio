@@ -23,9 +23,11 @@ const visible = filter === 'All'
     </button>
   ))}
 </div>
-      {visible.map((project) => (
-        <ProjectCard key={project.title} {...project} />
-      ))}
+     <div className="project-grid">
+  {visible.map((project) => (
+    <ProjectCard key={project.title} {...project} />
+  ))}
+</div>
     </section>
   )
 }

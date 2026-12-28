@@ -613,3 +613,8 @@ main > section {
   border-color: var(--forest);
   font-weight: 600;
 }
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+  gap: 24px;
+}
