@@ -591,3 +591,25 @@ main > section {
    --card-hover: #2C3A31;
   }
 }
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.filters button {
+  font: inherit;
+  color: var(--ink);
+  background: transparent;
+  border: 2px solid var(--sand);
+  border-radius: 999px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+.filters button[aria-pressed='true'] {
+  background: var(--sand);
+  border-color: var(--forest);
+  font-weight: 600;
+}
