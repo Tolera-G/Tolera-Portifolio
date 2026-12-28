@@ -3,16 +3,20 @@ import photo from '../assets/images/tolera-small.jpg'
 import { useState, useEffect } from 'react'
 function Header() {
   const [isOpen, setIsOpen] = useState(false)
+
   useEffect(() => {
   const close = () => setIsOpen(false)
   const handleKey = (event) => {
     if (event.key === 'Escape') close()
   }
-
+const handleClick = (event) => {
+  if (!event.target.closest('#main-nav, .menu-toggle')) close()
+}
   document.addEventListener('keydown', handleKey)
   window.addEventListener('scroll', close, { passive: true })
-
+ document.addEventListener('click', handleClick)
   return () => {
+    document.removeEventListener('click', handleClick)
     document.removeEventListener('keydown', handleKey)
     window.removeEventListener('scroll', close)
   }
