@@ -618,3 +618,19 @@ main > section {
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
   gap: 24px;
 }
+.project-grid .project-card {
+  margin: 0;
+  padding: 16px;
+  border: 1px solid var(--sand);
+  border-radius: 12px;
+}
+
+.project-grid .project-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 8px;
+}
