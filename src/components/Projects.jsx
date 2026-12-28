@@ -5,6 +5,9 @@ import { useState } from 'react'
 function Projects() {
     const [filter, setFilter] = useState('All')
 const filters = ['All', 'JavaScript', 'Research']
+const visible = filter === 'All'
+  ? projects
+  : projects.filter((project) => project.tags.includes(filter))
   return (
     <section id="projects" aria-labelledby="projects-title">
       <h2 id="projects-title">Projects</h2>
@@ -20,7 +23,7 @@ const filters = ['All', 'JavaScript', 'Research']
     </button>
   ))}
 </div>
-      {projects.map((project) => (
+      {visible.map((project) => (
         <ProjectCard key={project.title} {...project} />
       ))}
     </section>
