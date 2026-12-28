@@ -1,9 +1,22 @@
-function ProjectCard({ title, description, image, alt }) {
+function ProjectCard({ title, status, description, image, alt, tags = [], demo, code }) {
   return (
     <article className="project-card">
-      <img className="project-shot" src={image} alt={alt} width="640" height="400" loading="lazy" />
-      <h3>{title}</h3>
+      {image && (
+        <img className="project-shot" src={image} alt={alt} width="640" height="400" loading="lazy" />
+      )}
+      <h3>{title} {status && <span className="status">({status})</span>}</h3>
       <p>{description}</p>
+      <ul className="tags" aria-label="Skills used">
+        {tags.map((tag) => (
+          <li key={tag}>{tag}</li>
+        ))}
+      </ul>
+      {demo && code && (
+        <div className="project-links">
+          <a href={demo} target="_blank" rel="noopener">Live demo</a>
+          <a href={code} target="_blank" rel="noopener">Source code</a>
+        </div>
+      )}
     </article>
   )
 }
