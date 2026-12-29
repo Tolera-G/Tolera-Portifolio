@@ -1,3 +1,9 @@
+import About from "../components/About";
+
 export default function Home() {
-  return <h1>Hello from Next.js</h1>;
+  return (
+    <main id="top">
+      <About />
+    </main>
+  );
 }
