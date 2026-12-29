@@ -1,3 +1,4 @@
+import "../index.css";
 export const metadata = {
   title: "Tolera Girma | Portfolio",
 };
