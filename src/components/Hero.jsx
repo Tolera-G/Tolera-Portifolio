@@ -7,7 +7,7 @@ function Hero() {
         <p>I like turning problems I see around me into practical tools.</p>
         <a className="button" href="#projects">See my projects</a>
       </div>
-      <img className="hero-photo" src={heroPhoto} alt="Portrait of Tolera Girma" width="280" height="280" />
+      <img className="hero-photo" src={heroPhoto.src} alt="Portrait of Tolera Girma" width="280" height="280" />
     </section>
   )
 }
