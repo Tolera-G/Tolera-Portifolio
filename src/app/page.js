@@ -1,5 +1,5 @@
 import About from "../components/About";
-import Footer from "../components/footer";
+import Footer from "../components/Footer";
 
 
 
