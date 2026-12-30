@@ -1,6 +1,5 @@
 "use client"
 import { useState, useEffect } from 'react'
-import photo from '../assets/images/tolera-small.jpg'
 
 function Header() {
   const [isOpen, setIsOpen] = useState(false)
@@ -8,12 +7,12 @@ function Header() {
   useEffect(() => {
     const close = () => setIsOpen(false)
 
-    const handleKey = (event) => {
+    const handleKey = (event: KeyboardEvent) => {
       if (event.key === 'Escape') close()
     }
 
-    const handleClick = (event) => {
-      if (!event.target.closest('#main-nav, .menu-toggle')) close()
+   const handleClick = (event: MouseEvent) => { const handleClick = (event) => {
+      if (!(event.target as HTMLElement).closest('#main-nav, .menu-toggle')) close()
     }
 
     document.addEventListener('keydown', handleKey)
@@ -52,7 +51,7 @@ function Header() {
         aria-label="Main"
         className={isOpen ? 'open' : ''}
         onClick={(event) => {
-          if (event.target.closest('a')) setIsOpen(false)
+          if ((event.target as HTMLElement).closest('a')) setIsOpen(false)
         }}
       >
         <ul>
