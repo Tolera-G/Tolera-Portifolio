@@ -1,3 +1,4 @@
+"use client"
 import { useState, useEffect } from 'react'
 import photo from '../assets/images/tolera-small.jpg'
 
@@ -7,12 +8,12 @@ function Header() {
   useEffect(() => {
     const close = () => setIsOpen(false)
 
-    const handleKey = (event) => {
+    const handleKey = (event: KeyboardEvent) => {
       if (event.key === 'Escape') close()
     }
 
-    const handleClick = (event) => {
-      if (!event.target.closest('#main-nav, .menu-toggle')) close()
+       const handleClick = (event: MouseEvent) => {
+      if (!(event.target as HTMLElement).closest('#main-nav, .menu-toggle')) close()
     }
 
     document.addEventListener('keydown', handleKey)
@@ -29,7 +30,7 @@ function Header() {
   return (
     <header className="site-header">
       <a className="site-name" href="#top">
-        <img className="site-photo" src={photo} alt="" width="36" height="36" />
+        <img className="site-photo" src={photo.src} alt="" width="36" height="36" />
         <span>Tolera Girma</span>
       </a>
 
@@ -51,7 +52,7 @@ function Header() {
         aria-label="Main"
         className={isOpen ? 'open' : ''}
         onClick={(event) => {
-          if (event.target.closest('a')) setIsOpen(false)
+          if ((event.target as HTMLElement).closest('a')) setIsOpen(false)
         }}
       >
         <ul>
