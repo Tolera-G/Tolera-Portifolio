@@ -1,22 +1,11 @@
-# Tolera Girma – Portfolio
-
-My personal portfolio, rebuilt with React.
-
-Live site: https://tolera-g.github.io/Tolera-Portifolio/
-
 ## Built with
-
-- React and Vite
+- Next.js (App Router, static export)
+- React and TypeScript
 - CSS
+- GitHub Actions and GitHub Pages
 
-## Features
+## Run locally
+npm install
+npm run dev
 
-- Reusable components
-- Project filter
-- Mobile menu
-- Light and dark themes
-
-## Run it locally
-
-    npm install
-    npm run dev
+Then open http://localhost:3000/Tolera-Portifolio
