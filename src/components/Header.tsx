@@ -1,7 +1,6 @@
 "use client"
 import { useState, useEffect } from 'react'
-
-const photoSrc = '/images/tolera-small.jpg'
+import photo from '../assets/images/tolera-small.jpg'
 
 function Header() {
   const [isOpen, setIsOpen] = useState(false)
