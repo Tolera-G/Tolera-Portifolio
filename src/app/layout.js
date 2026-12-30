@@ -1,7 +1,19 @@
 import "../index.css";
 export const metadata = {
-  title: "Tolera Girma | Portfolio",
-};
+  title: "Tolera Girma – Software Engineering Student",
+  description: "I like turning problems I see around me into practical tools. Projects, skills and my journey as a software engineering student.",
+  openGraph: {
+    type: "website",
+    title: "Tolera Girma – Software Engineering Student",
+    description: "I like turning problems I see around me into practical tools. Projects, skills and my journey as a software engineering student.",
+    url: "https://tolera-g.github.io/Tolera-Portifolio",
+    images: [{
+      url: "https://tolera-g.github.io/Tolera-Portifolio/images/share.png",
+      alt: "Tolera Girma, software engineering student, with a portrait photo",
+    }],
+  },
+  twitter: { card: "summary_large_image" },
+};;
 
 export default function RootLayout({ children }) {
   return (
