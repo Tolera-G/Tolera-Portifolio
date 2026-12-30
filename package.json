@@ -6,8 +6,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "lint": "oxlint",
-    "preview": "next start"
+    "lint": "oxlint"
   },
   "dependencies": {
     "next": "^16.5.3",
