@@ -29,7 +29,7 @@ function Header() {
   return (
     <header className="site-header">
       <a className="site-name" href="#top">
-        <img className="site-photo" src={photo} alt="" width="36" height="36" />
+        <img className="site-photo" src={photo.src} alt="" width="36" height="36" />
         <span>Tolera Girma</span>
       </a>
 
