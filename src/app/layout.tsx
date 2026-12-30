@@ -15,7 +15,7 @@ export const metadata = {
   twitter: { card: "summary_large_image" },
 };;
 
-export default function RootLayout({ children }) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
         <head>
