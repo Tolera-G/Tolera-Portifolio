@@ -1,6 +1,8 @@
 "use client"
 import { useState, useEffect } from 'react'
 
+const photoSrc = '/images/tolera-small.jpg'
+
 function Header() {
   const [isOpen, setIsOpen] = useState(false)
 
@@ -11,7 +13,7 @@ function Header() {
       if (event.key === 'Escape') close()
     }
 
-   const handleClick = (event: MouseEvent) => { const handleClick = (event) => {
+       const handleClick = (event: MouseEvent) => {
       if (!(event.target as HTMLElement).closest('#main-nav, .menu-toggle')) close()
     }
 
