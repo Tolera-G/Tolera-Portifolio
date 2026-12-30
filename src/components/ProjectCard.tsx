@@ -1,4 +1,17 @@
-function ProjectCard({ title, status, description, image, alt, tags = [], demo, code }) {
+import type { StaticImageData } from 'next/image'
+
+type ProjectCardProps = {
+  title: string
+  description: string
+  status?: string
+  image?: StaticImageData
+  alt?: string
+  tags?: string[]
+  demo?: string
+  code?: string
+}
+
+function ProjectCard({ title, status, description, image, alt, tags = [], demo, code }: ProjectCardProps) {
   return (
     <article className="project-card">
       {image && (
