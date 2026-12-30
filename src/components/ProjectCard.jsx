@@ -2,7 +2,7 @@ function ProjectCard({ title, status, description, image, alt, tags = [], demo, 
   return (
     <article className="project-card">
       {image && (
-        <img className="project-shot" src={image} alt={alt} width="640" height="400" loading="lazy" />
+        <img className="project-shot" src={image.src} alt={alt} width="640" height="400" loading="lazy" />
       )}
       <h3>{title} {status && <span className="status">({status})</span>}</h3>
       <p>{description}</p>
