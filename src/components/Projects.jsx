@@ -1,3 +1,4 @@
+"use client";
 import ProjectCard from './ProjectCard'
 import { projects } from '../data/projects'
 import { useState } from 'react'
