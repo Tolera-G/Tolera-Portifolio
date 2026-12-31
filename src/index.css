@@ -280,16 +280,6 @@ main > section {
   color: var(--stone);
 }
 
-/* 8. Projects: three cards side by side */
-#projects {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: var(--space-3);
-}
-
-/* The section heading spans all three columns */
-#projects h2 { grid-column: 1 / -1; margin-bottom: 0; }
-
 .project-card {
   background: var(--sand);
   border-radius: 12px;
