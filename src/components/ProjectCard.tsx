@@ -24,10 +24,10 @@ function ProjectCard({ title, status, description, image, alt, tags = [], demo, 
           <li key={tag}>{tag}</li>
         ))}
       </ul>
-      {demo && code && (
+            {(demo || code) && (
         <div className="project-links">
-          <a href={demo} target="_blank" rel="noopener">Live demo</a>
-          <a href={code} target="_blank" rel="noopener">Source code</a>
+          {demo && <a href={demo} target="_blank" rel="noopener">Live demo</a>}
+          {code && <a href={code} target="_blank" rel="noopener">Source code</a>}
         </div>
       )}
     </article>
