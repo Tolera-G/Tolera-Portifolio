@@ -61,4 +61,11 @@ export const projects = [
     demo: 'https://tolera-g.github.io/Study-Planner/',
     code: 'https://github.com/Tolera-G/Study-Planner',
   },
+    {
+    title: 'PC Verification System',
+    status: 'team project, in development',
+    description: 'A system to register and verify students’ computers at a university. In our team, I worked on the database design and built the admin API with tests.',
+    tags: ['JavaScript', 'Node.js', 'Express', 'MySQL', 'Teamwork'],
+    code: 'https://github.com/SPEC-DEVELOPERS-ORG/pc-verification-system',
+  },
 ]
