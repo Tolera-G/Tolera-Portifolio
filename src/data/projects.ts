@@ -2,7 +2,7 @@ import todo from '../assets/images/smart-to-do.png'
 import team from '../assets/images/team.png'
 import calculator from '../assets/images/calculator.png'
 import finder from '../assets/images/profile-finder.png'
-
+import gpa from '../assets/images/gpa-tracker.png'
 export const projects = [
   {
     title: 'Smart To-Do List',
@@ -41,5 +41,14 @@ export const projects = [
     tags: ['HTML', 'CSS', 'JavaScript', 'REST API'],
     demo: 'https://tolera-g.github.io/Github-profile-finder/',
     code: 'https://github.com/Tolera-G/Github-profile-finder',
+  },
+    {
+    title: 'Grade and GPA Tracker',
+    description: 'Lists courses with search, filtering and sorting, and calculates a credit-weighted GPA.',
+    image: gpa,
+    alt: 'Screenshot of the Grade and GPA Tracker app',
+    tags: ['HTML', 'CSS', 'JavaScript'],
+    demo: 'https://tolera-g.github.io/Grade-GPA-Tracker/',
+    code: 'https://github.com/Tolera-G/Grade-GPA-Tracker',
   },
 ]
