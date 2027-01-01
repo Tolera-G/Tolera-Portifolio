@@ -3,6 +3,7 @@ import team from '../assets/images/team.png'
 import calculator from '../assets/images/calculator.png'
 import finder from '../assets/images/profile-finder.png'
 import gpa from '../assets/images/gpa-tracker.png'
+import planner from '../assets/images/study-planner.png'
 export const projects = [
   {
     title: 'Smart To-Do List',
@@ -50,5 +51,14 @@ export const projects = [
     tags: ['HTML', 'CSS', 'JavaScript'],
     demo: 'https://tolera-g.github.io/Grade-GPA-Tracker/',
     code: 'https://github.com/Tolera-G/Grade-GPA-Tracker',
+  },
+    {
+    title: 'Study Planner',
+    description: 'Add, complete, delete and filter study tasks, which stay saved in the browser after a refresh.',
+    image: planner,
+    alt: 'Screenshot of the Study Planner app',
+    tags: ['HTML', 'CSS', 'JavaScript', 'LocalStorage'],
+    demo: 'https://tolera-g.github.io/Study-Planner/',
+    code: 'https://github.com/Tolera-G/Study-Planner',
   },
 ]
