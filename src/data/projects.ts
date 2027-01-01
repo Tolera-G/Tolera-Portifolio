@@ -1,6 +1,7 @@
 import todo from '../assets/images/smart-to-do.png'
 import team from '../assets/images/team.png'
 import calculator from '../assets/images/calculator.png'
+import finder from '../assets/images/profile-finder.png'
 
 export const projects = [
   {
@@ -31,5 +32,14 @@ export const projects = [
     tags: ['HTML', 'CSS', 'JavaScript'],
     demo: 'https://tolera-g.github.io/BUDGET-CALCULATOR/',
     code: 'https://github.com/Tolera-G/BUDGET-CALCULATOR',
+  },
+    {
+    title: 'GitHub Profile Finder',
+    description: 'Search a GitHub username to see the public profile, with loading and error messages and recent searches.',
+    image: finder,
+    alt: 'Screenshot of the GitHub Profile Finder app',
+    tags: ['HTML', 'CSS', 'JavaScript', 'REST API'],
+    demo: 'https://tolera-g.github.io/Github-profile-finder/',
+    code: 'https://github.com/Tolera-G/Github-profile-finder',
   },
 ]
